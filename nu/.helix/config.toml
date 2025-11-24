@@ -1,0 +1,5 @@
+
+[keys.normal."+"]
+t = ":pipe ./test_template.nu" 
+[keys.select."+"]
+t = ":pipe ./test_template.nu" 
